@@ -8,6 +8,26 @@
 - 需求跟踪：[docs/需求状态.md](docs/需求状态.md)
 - 原始需求：[storys/storys.md](storys/storys.md)
 
+## 运行环境（已验证）
+
+- **构建工具链**：JDK 17、Android build-tools 35、platform 36、platform-tools；`build\setup_toolchain.cmd` 一键下载便携工具链（位置可用环境变量 `ANDROID_BUILD_TOOLS` 覆盖，已装则跳过）。
+- **目标系统**：ColorOS 17（OPPO）。v0.1.4 已真机验证。
+- 无 Gradle、无第三方依赖、无任何 Android 权限。
+
+## 构建与打包
+
+```bat
+build\setup_toolchain.cmd   :: 首次：下载便携工具链
+build\build.cmd             :: 单测 + 编译 + 签名，产出 release\hongguo-ad-skip-v<版本>.apk
+
+:: 真机安装与日志
+adb install -r release\hongguo-ad-skip-v0.1.4.apk
+adb logcat -v time -s HongguoAdSkip:V
+```
+
+- 发新版本只改 `src\AndroidManifest.xml` 的 `versionCode` 与 `versionName`，产物名随之变化。
+- 签名密钥在 `build\keystore\`（不入库，已 gitignore）：换签名后无法覆盖安装，注意自行备份。
+
 ## 使用说明
 
 （待补充）
