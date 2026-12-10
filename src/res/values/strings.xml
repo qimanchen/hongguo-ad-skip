@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">红果广告助手</string>
+    <string name="intro">在红果短剧的播放页，识别到广告并等倒计时结束后自动上滑，跳过广告继续看剧。</string>
+    <string name="master_switch">自动跳过广告</string>
+    <string name="service_on">无障碍服务：已开启</string>
+    <string name="service_off">无障碍服务：未开启，请先开启</string>
+    <string name="open_accessibility_settings">去开启无障碍服务</string>
+    <string name="diag_switch">诊断日志</string>
+    <string name="diag_hint">仅用于排查识别问题：开启后，在红果前台时每 2 秒把界面上可见的文字和图标位置写入系统日志，耗电会增加。平时请保持关闭。</string>
+    <string name="scope">生效范围：仅红果免费短剧（com.phoenix.read）的短剧播放页。系统层面收不到其它应用的事件，不联网，不申请任何权限。</string>
+    <string name="accessibility_summary">在红果短剧播放页自动上滑跳过广告</string>
+    <string name="accessibility_description">识别红果免费短剧播放页里的广告提示，等倒计时结束后自动上滑跳过广告。只读取红果的界面内容，不读取其它应用，不联网。</string>
+</resources>

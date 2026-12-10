@@ -1,0 +1,3 @@
+# Build intermediates and the local signing key; the key must never be committed.
+build/out/
+build/keystore/
